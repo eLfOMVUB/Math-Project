@@ -4,9 +4,9 @@
 Do spending patterns for young and old households in Belgium differ from other countries (other EU countries)?
 
 ## Data source:
-Structure of consumption expenditure by age of the reference person and COICOP consumption purpose (Eurostat)
-This dataset contains spending patterns across different countries, ages and different types of goods
-link to the dataset website: https://ec.europa.eu/eurostat/databrowser/view/hbs_str_t225__custom_24566645/default/table
+Structure of consumption expenditure by age of the reference person and COICOP consumption purpose (Eurostat).
+This dataset contains spending patterns across different countries, ages and different types of goods.
+Link to the dataset website: https://ec.europa.eu/eurostat/databrowser/view/hbs_str_t225__custom_24566645/default/table
 
 ## Analyses:
 1. Young and old households in Belgium: for each spending category, comparing the share of under-30s and 60+ households in 2020 and compute the gap (60+ minus under 30).
