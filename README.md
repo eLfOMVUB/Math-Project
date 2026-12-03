@@ -24,3 +24,6 @@ The big difference is housing: in most EU countries older households spend much 
 
 ## Website:
 https://elfomvub.github.io/Math-Project/
+
+## Use of modern AI tools:
+As allowed in the project guidelines, I used AI tools (Claude) to help with writing the code and the website, as well as searching for the dataset and interpreting the results.
